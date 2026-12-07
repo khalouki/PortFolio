@@ -8,7 +8,7 @@ export const profile = {
   email: "abdelkhalkessaid1@gmail.com",
   github: "https://github.com/khalouki",
   linkedin: "https://www.linkedin.com/in/abdelkhalk-essaid/",
-  cv: "./ABDELKHALK_ESSAID_RESUME.pdf",
+  cv: "./CV_ABDELKHALK_ESSAID.pdf",
   image: "/pro.avif",
 };
 
